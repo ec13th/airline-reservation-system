@@ -1,0 +1,20 @@
+{
+  "name": "airline-reservation-system",
+  "version": "1.0.0",
+  "description": "Airline Reservation System - CS160 Database Systems Project",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "init-db": "node database/init.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^12.10.0",
+    "cors": "^2.8.6",
+    "dotenv": "^16.6.1",
+    "express": "^4.22.2",
+    "msnodesqlv8": "^5.2.0",
+    "mssql": "^12.5.4",
+    "mysql2": "^3.6.0"
+  }
+}

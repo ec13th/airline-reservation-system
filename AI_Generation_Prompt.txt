@@ -1,0 +1,19 @@
+Act as an expert Presentation and Report Designer. I need you to create a comprehensive and visually appealing Presentation and a detailed Project Report for my University Project. 
+
+**Project Title:** Airline Reservation System (Database Management System Project)
+**Technology Stack:** Node.js, Express.js (Backend), HTML5, CSS3, Vanilla JavaScript (Frontend), Microsoft SQL Server (Database).
+
+**Project Description:**
+This is a comprehensive web-based application designed to manage airline operations. The system allows administrators to manage various entities including Airlines, Airports, Aircraft, Passengers, Flights, Bookings, and Payments. It features a modern, responsive dashboard with key performance indicators, dynamic data tables, and an interactive Entity-Relationship Diagram (ERD).
+
+**Key Features & Modules:**
+1. **Dashboard:** Displays real-time metrics and recent booking statuses.
+2. **Passenger Management:** Add, view, and manage passenger details (Name, Passport, Nationality).
+3. **Flight Management:** Schedule flights, assign aircraft, and track flight statuses (Scheduled, Delayed, Arrived).
+4. **Bookings & Payments:** Handle flight reservations, assign seats, and track payment transactions.
+5. **Database Architecture (ERD):** Relational schema linking Airlines to Flights, Passengers to Bookings, and Bookings to Payments.
+
+**Instructions for the AI:**
+1. Please generate a highly detailed **Project Report** (approx. 5-7 pages of content) with an Introduction, System Architecture, Technologies Used, Module Descriptions, and Conclusion. Leave clearly marked placeholders like "[INSERT SCREENSHOT OF XYZ]" where I should put pictures of my code and website outputs.
+2. Please generate a 10-slide **Presentation Deck** outline (or generate the actual slides if you are an AI like Gamma) covering the project overview, database architecture, backend logic, frontend UI, and system outputs. Include specific placeholders for screenshots of the `server.js` code, the `index.html` frontend, and the Dashboard/Bookings UI.
+3. Keep the tone academic, professional, and suitable for a university-level computer science or IT project submission.
